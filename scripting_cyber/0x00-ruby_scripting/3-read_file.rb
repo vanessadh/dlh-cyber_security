@@ -1,4 +1,5 @@
 #!/usr/bin/env ruby
+
 require 'json'
 
 def count_user_ids(path)

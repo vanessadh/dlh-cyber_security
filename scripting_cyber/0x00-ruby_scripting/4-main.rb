@@ -1,3 +1,5 @@
+#!/usr/bin/env ruby
+
 require_relative '3-read_file'
 require_relative '4-write_file'
 
